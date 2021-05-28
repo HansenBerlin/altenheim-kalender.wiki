@@ -16,7 +16,7 @@
 
 ***
 
-## Code
+## Code & Architektur
 * [[Codestyle]]
 * [[Nutzung von GitHub]]
 * [[MVC-Modell]]
@@ -24,7 +24,7 @@
 
 ***
 
-## Qualität
+## Qualität und Automatisierung
+* [[User Tests]]
 * [[Unit Tests]]
 * [[CI und CD]]
-* [[Deployment]]
