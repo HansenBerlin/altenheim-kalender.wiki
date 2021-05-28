@@ -2,7 +2,7 @@
 
 Einfach als Markdown mit `[[Name des Dokuments]]` einen Link anlegen, die Seite hier speichern, auf den Link klicken und dort das Dokument reinziehen.
 
-[[Lastenheft]]
-[[Pflichtenheft]]
-[[Vortrag JavaFX]]
-[[Vortrag Git]]
+* [[Lastenheft]]
+* [[Pflichtenheft]]
+* [[Vortrag JavaFX]]
+* [[Vortrag Git]]
