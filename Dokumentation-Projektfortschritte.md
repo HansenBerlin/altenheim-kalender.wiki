@@ -11,7 +11,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 ### 7. Mai
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
-| Erstellen von Userstories | [#21](../issues/21) | Alle bis auf Hannes haben drei Userstories erstellt. [#22](../issues/22) [#23](../issues/23) [#24](../issues/24) [#25](../issues/25) [#26](../issues/26) [#27](../issues/27) [#28](../issues/28) [#29](../issues/29) [#30](../issues/30) [#31](../issues/31) [#32](../issues/32) [#33](../issues/33) [#34](../issues/34) [#35](../issues/35) [36](../issues/36) [#37](../issues/37) [#38](../issues/38) [#39](../issues/39) |
+| Erstellen von Userstories | [#21](../issues/21) | Jeder hat drei Userstories erstellt. [#22](../issues/22) [#23](../issues/23) [#24](../issues/24) [#25](../issues/25) [#26](../issues/26) [#27](../issues/27) [#28](../issues/28) [#29](../issues/29) [#30](../issues/30) [#31](../issues/31) [#32](../issues/32) [#33](../issues/33) [#34](../issues/34) [#35](../issues/35) [36](../issues/36) [#37](../issues/37) [#38](../issues/38) [#39](../issues/39) [#115](../issues/115) [#116](../issues/116) [#117](../issues/117) |
 | Spezifizierung der Idee | | Wir wollen die App für Desktop (nicht mobile) umsetzen. Wir wollen in einem POC probieren, ob wie APIs einbinden können um Wegstrecken und Öffnungszeiten mit einzubeziehen. |
 | Einigung Projektmanagementsystem | | Wir wollen GitHub als PM System und für die Sourcecodeverwaltung nutzen. |
 | grobe Definition der Meilensteine | | Wir wollen das Projekt möglichst nicht in die Praxisphase strecken, da einige von uns dann sehr wenig Zeit haben werden. |
