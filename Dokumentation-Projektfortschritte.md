@@ -42,7 +42,19 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 ### 28. Mai
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
-| foo | bar | baz |
+| Ergebnisse UI Mock | | Robert und Nico R. stellen den Entwurf der GUI vor. Feedback bis nächsten Dienstag im Ticket, dann Verfeinerung [#73](../issues/73)|
+| Ergebnisse Lastenheft | | Kamilla und Corentin stellen das Lastenheft vor, die bisherigen "Entwickler (Firma)" des Prototyps stellen Fragen zu Unklarheiten. Größtenteils ist aber allen die Anforderung klar. Das LH soll noch etwas überarbeitet werden und dann als Grundlage fürs PH dienen. |
+| Ergebnisse CI/CD | | Mit Maven als Grundlage wurde eine CI (Unittests, statische Codeanalyse, Code Vulnerability Check, Build) und CD (Deployment eines packages bei erfolgreichem Merge in den master) realisiert. [Actions](https://github.com/HansenBerlin/altenheim-kalender/actions)|
+| Erstellung Pflichtenheft | [#114](../issues/114) | s.o., technisch dezidierter. Block: Dozenten fragen, ob wirklich beides notwendig ist. |
+| POC Importe | [#103](../issues/103) | Bevor das Feature ins Pflichtenheft übernommen werden kann muss in einem POC die Machbarkeit geprüft werden und eine Ressourceneinschätzung erfolgen. |
+| POC Exporte | [#104](../issues/104) | analaog zu 103 |
+| POC HWR Scraper | [#102](../issues/102) | analog zu 103 und 104 |
+| Umbau der Factory | [#98](../issues/98) | Die Factory zur Erzeugung der Kalendereinträge muss an CalendarFX angepasst werden. |
+| Umbau der Vorschlagslogik | [#99](../issues/99) | analog (Anpassung), blocked by: 98 |
+| Implementierung des UI Entwurfs | [#94](../issues/94) | Der Entwurf soll ab Dienstag (Rückmeldeschluss) implementiert werden. |
+| Architektur | [#17](../issues/17) [#18](../issues/18) | Als Vorbereitung auf die Erstellung der UML Klassendiagramme und um alle auf einen Stand für das geplante Pattern zu bringen, ist ein extra Termin für Dienstag, den 1.6., 21 Uhr angesetzt.  |
+| Aufgabenverteilung | | s. Tickets, das meiste soll in der nächsten Woche in 2er Teams (PP) umgesetzt werden |
+
 
 ### 1. Juni
 | Thema | Tickets | Ergebnis |
