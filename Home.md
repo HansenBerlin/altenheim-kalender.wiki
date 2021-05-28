@@ -26,5 +26,5 @@
 
 ## Qualität
 * [[Unit Tests]]
-* [[Continous Integration]]
+* [[CI & CD]]
 * [[Deployment]]
