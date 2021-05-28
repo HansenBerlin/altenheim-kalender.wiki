@@ -4,7 +4,8 @@
 &ensp;&ensp;&ensp;
 ![](https://img.shields.io/github/languages/code-size/hansenberlin/altenheim-kalender)
 &ensp;&ensp;&ensp;
-![GitHub issues](https://img.shields.io/github/issues/hansenberlin/altenheim-kalender) ![GitHub closed issues](https://img.shields.io/github/issues-closed/hansenberlin/altenheim-kalender) 
+![GitHub issues](https://img.shields.io/github/issues/hansenberlin/altenheim-kalender) 
+![GitHub closed issues](https://img.shields.io/github/issues-closed/hansenberlin/altenheim-kalender) 
 &ensp;&ensp;&ensp;
 ![](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/peanutklein.png)
 
