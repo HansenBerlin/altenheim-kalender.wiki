@@ -11,6 +11,9 @@ Dadurch ist es z.B. möglich auf statische Aufrufe komplett zu verzichten. Werde
 DI basiert auf dem Konzept der Inversion of Control (IOC). High Level Objekte bauen sich nicht die Low Level Objekte, die sie brauchen, sondern bekommen diese übergeben (Prinzip: High Level Objekte dürfen nicht von Low Level Objekten abhängen, beide sollten von Abstraktionen abhängen, also Interfaces oder abstrakten Klassen). 
 
 ## Beispiel
+Ich habe [hier mal](https://github.com/HansenBerlin/dependencyInjectionDemo) ein schnelles Beispiel zur Veranschaulichung erstellt. DI und IOC werden hier mit Interfaces realisiert.
+
+## Vereinfachtes Schaubild
 Ein stark vereinfachtes Beispiel zeigt im Vergleich ganz gut, wie DI konzeptionell funktioniert:
 
 ![](https://devopedia.org/images/article/30/4020.1536743448.gif)
