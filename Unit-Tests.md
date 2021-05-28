@@ -1,3 +1,5 @@
+##TBD
+
 ## Testing
 Können wir im Rahmen eines kleinen Projektes sicherlich nicht in Gänze abdecken, aber im Sinne der Best Practices und zumal es ja auch (sinnvollerweise) explizit verlangt wird sollten wir uns drauf einigen wie wir da vorgehen. Möglichkeiten:
 * Pfadüberdeckung usw. (wie im 1. Sem. durchgenommen): das kann man relativ schnell mit Tools abbilden, kenne das nur für VS, bei VS Code oder Eclipse gibts das aber sicherlich auch. Sollten wir also machen.
