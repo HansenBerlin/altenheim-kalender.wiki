@@ -1,1 +1,1 @@
-Footer
+![](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/footer.jpg)Footer
