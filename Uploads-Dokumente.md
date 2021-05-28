@@ -1,8 +1,10 @@
-## Hier können wir alles hochladen was an externen Dokumenten entsteht
+Hier können wir alles hochladen was an externen Dokumenten entsteht. Ordner im Master wikiUploads, dort die Files hochladen und hier verlinken.
 
-Einfach als Markdown mit `[[Name des Dokuments]]` einen Link anlegen, die Seite hier speichern, auf den Link klicken und dort das Dokument reinziehen. --klappt so doch nicht, checke ich nochmal...
+## Dokumentation
+* Lastenheft
+* Pflichtenheft
 
-* [[Lastenheft]]
-* [[Pflichtenheft]]
-* [[Vortrag JavaFX]]
-* [[Vortrag Git]]
+## Vorträge
+* [Projektvorstellung (.png)](https://github.com/HansenBerlin/altenheim-kalender/blob/master/wikiUploads/images/Kalenderapp.png)
+* [Git Projektmanagement (.pdf)](https://github.com/HansenBerlin/altenheim-kalender/blob/master/wikiUploads/documents/Git.pdf)
+* [Java FX OOP (.pdf)](https://github.com/HansenBerlin/altenheim-kalender/blob/master/wikiUploads/documents/javafx.pdf)
