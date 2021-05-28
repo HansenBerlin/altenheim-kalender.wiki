@@ -26,5 +26,5 @@
 
 ## Qualität
 * [[Unit Tests]]
-* [[CI & CD]]
+* [[CI und CD]]
 * [[Deployment]]
