@@ -51,7 +51,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | POC HWR Scraper | [#102](../issues/102) | analog zu 103 und 104 |
 | Umbau der Factory | [#98](../issues/98) | Die Factory zur Erzeugung der Kalendereinträge muss an CalendarFX angepasst werden. |
 | Umbau der Vorschlagslogik | [#99](../issues/99) | analog (Anpassung), blocked by: 98 |
-| Implementierung des UI Entwurfs | [#94](../issues/94) | Der Entwurf soll ab Dienstag (Rückmeldeschluss) implementiert werden. |
+| Implementierung des UI Entwurfs | [#94](../issues/94) [#119](../issues/119) | Der Entwurf soll ab Dienstag (Rückmeldeschluss) implementiert werden. Check: Können in einer Stage mehrere FXML Files geladen werden (Entkopplung der Views)? |
 | Architektur | [#17](../issues/17) [#18](../issues/18) | Als Vorbereitung auf die Erstellung der UML Klassendiagramme und um alle auf einen Stand für das geplante Pattern zu bringen, ist ein extra Termin für Dienstag, den 1.6., 21 Uhr angesetzt.  |
 | Aufgabenverteilung | | s. Tickets, das meiste soll in der nächsten Woche in 2er Teams (PP) umgesetzt werden |
 
