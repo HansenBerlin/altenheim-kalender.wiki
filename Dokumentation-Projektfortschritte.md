@@ -52,7 +52,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Umbau der Factory | [#98](../issues/98) | Die Factory zur Erzeugung der Kalendereinträge muss an CalendarFX angepasst werden. |
 | Umbau der Vorschlagslogik | [#99](../issues/99) | analog (Anpassung), blocked by: 98 |
 | Implementierung des UI Entwurfs | [#94](../issues/94) [#119](../issues/119) | Der Entwurf soll ab Dienstag (Rückmeldeschluss) implementiert werden. Check: Können in einer Stage mehrere FXML Files geladen werden (Entkopplung der Views)? |
-| Architektur | [#17](../issues/17) [#18](../issues/18) | Als Vorbereitung auf die Erstellung der UML Klassendiagramme und um alle auf einen Stand für das geplante Pattern zu bringen, ist ein extra Termin für Dienstag, den 1.6., 21 Uhr angesetzt.  |
+| Architektur | [#17](../issues/17) [#18](../issues/18) [#50](../issues/50) | Als Vorbereitung auf die Erstellung der UML Klassendiagramme und um alle auf einen Stand für das geplante Pattern zu bringen, ist ein extra Termin für Dienstag, den 1.6., 21 Uhr angesetzt.  |
 | Aufgabenverteilung | | s. Tickets, das meiste soll in der nächsten Woche in 2er Teams (PP) umgesetzt werden |
 
 
@@ -60,7 +60,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
 | Kurzes Update der Fortschritte|  | alles klar soweit |
-| Erstellung Architekturmodell | | erledigt: [#17](../issues/17) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: 1. [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) 2. [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/archmodel.png) |
+| Erstellung Architekturmodell | | erledigt: [#17] und [#50](../issues/50)(../issues/17) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: 1. [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) 2. [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/archmodel.png) |
 
 ### 4. Juni
 | Thema | Tickets | Ergebnis |
