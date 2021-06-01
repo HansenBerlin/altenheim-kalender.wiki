@@ -59,7 +59,8 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 ### 1. Juni
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
-| foo | bar | baz |
+| Kurzes Update der Fortschritte|  | alles klar soweit |
+| Erstellung Architekturmodell | | erledigt: [#17](../issues/17) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/archmodel.png) |
 
 ### Woche 3, Juni
 | Thema | Tickets | Ergebnis |
