@@ -13,7 +13,7 @@
 ## Projekt
 * [[Dokumentation Projektfortschritte]]
 * [[Projektorganisation]]
-* [[Uploads Dokumente]]
+* [[Uploads Ergebnisse und Dokumentationsbestandteile]]
 
 ***
 
