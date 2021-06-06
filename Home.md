@@ -1,4 +1,5 @@
 # Altenheim - Kalender
+## [Aktuelle Version](https://github.com/HansenBerlin/altenheim-kalender/releases)
 
 [![Build and Unit Tests](https://github.com/HansenBerlin/altenheim-kalender/actions/workflows/maven.yml/badge.svg?branch=development)](https://github.com/HansenBerlin/altenheim-kalender/actions/workflows/maven.yml)  [![CodeQL](https://github.com/HansenBerlin/altenheim-kalender/actions/workflows/codeql-analysis.yml/badge.svg?branch=development)](https://github.com/HansenBerlin/altenheim-kalender/actions/workflows/codeql-analysis.yml) [![CodeFactor](https://www.codefactor.io/repository/github/hansenberlin/altenheim-kalender/badge?s=5bd89400cabda15caf2b73c36cb34c22492ee272)](https://www.codefactor.io/repository/github/hansenberlin/altenheim-kalender)
 &ensp;&ensp;&ensp;
