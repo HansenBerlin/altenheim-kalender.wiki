@@ -74,3 +74,4 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Umbau der Vorschlagslogik | [#99](../issues/99) | heute kein Ergebnis, funktionierender Zwischenstand Dienstag? |
 | Implementierung des UI Entwurfs | | [Ergebnis](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/grundlayout.gif) des UI Prototyps wird besprochen, [Farbpattern](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/colorpattern.png) finden alle gut, Anmerkungen zur SmartView in [#125](../issues/125) Robert passt den Kalender entsprechend der festgelegten Farben in den CSS Files an. |
 | neue Tasks bis Dienstag | [#134](../issues/134) [#140](../issues/140) | alle arbeiten an den o.g. weiter, plus Refactoring der MainView Klasse und Anpassung der Klassenstruktur, so dass dann alle Funktionen einfach eingebaut werden können. |
+| Nächster Termin | | Dienstag 12.30 |
