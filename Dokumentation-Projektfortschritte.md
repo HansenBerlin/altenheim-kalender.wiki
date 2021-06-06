@@ -59,10 +59,18 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 ### 1. Juni
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
-| Kurzes Update der Fortschritte|  | alles klar soweit |
+| Kurzes Update der Fortschritte |  | alles klar soweit |
 | Erstellung Architekturmodell | | erledigt: [#17] und [#50](../issues/50)(../issues/17) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: 1. [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) 2. [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/archmodel.png) |
+
 
 ### 4. Juni
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
-| foo | bar | baz |
+| "Abnahme" Lastenheft | | Bis auf kleinste Änderungen alles super, also [#15](../issues/15) abgeschlossen. |
+| Update (jeweils ca. 5 Minuten) der Zwischenergebnisse der 2er Teams | | s.u. |
+| POCs Import und Export | [#103](../issues/103) [#104](../issues/104) | verschiedene Bibliotheken ausprobiert, Import vorhandener ICS Files mit diesen nicht reibungslos. Kalenderobjekte von CalendarFX sind mit denen der libs nicht kompatibel. Idee ist es einen Wrapper zu bauen, der Start und Enddatum, sowie Zeiten und Terminname für das jeweils andere Objekt "übersetzt". Evtl. Zwischenergebnis im Biweekly am Dienstag. |
+| Scraper und Parser | [#102](../issues/102) | Sehr herausfordernd aufgrund der chaotischen HTML des HWR Kalenders, sollte aber mit eigenem Parser gehen (keine lib), funktionsfähiges Zwischenergebnis ist für Dienstag angestrebt. |
+| Umbau der Factory | | Ist umgebaut und kann jetzt fürs Testen der Smarten Suche genutzt werden. [#98](../issues/98) |
+| Umbau der Vorschlagslogik | [#99](../issues/99) | heute kein Ergebnis, funktionierender Zwischenstand Dienstag? |
+| Implementierung des UI Entwurfs | | [Ergebnis](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/grundlayout.gif) des UI Prototyps wird besprochen, [Farbpattern](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/colorpattern.png) finden alle gut, Anmerkungen zur SmartView in [#125](../issues/125) Robert passt den Kalender entsprechend der festgelegten Farben in den CSS Files an. |
+| neue Tasks bis Dienstag | [#134](../issues/134) [#140](../issues/140) | alle arbeiten an den o.g. weiter, plus Refactoring der MainView Klasse und Anpassung der Klassenstruktur, so dass dann alle Funktionen einfach eingebaut werden können. |
