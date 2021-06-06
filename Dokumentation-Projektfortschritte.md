@@ -60,7 +60,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
 | Kurzes Update der Fortschritte |  | alles klar soweit |
-| Erstellung Architekturmodell | | erledigt: [#17] und [#50](../issues/50)(../issues/17) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: 1. [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) 2. [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/archmodel.png) |
+| Erstellung Architekturmodell | | erledigt: [#17](../issues/17) und [#50](../issues/50) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: 1. [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) 2. [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/archmodel.png) |
 
 
 ### 4. Juni
@@ -73,5 +73,6 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Umbau der Factory | | Ist umgebaut und kann jetzt fürs Testen der Smarten Suche genutzt werden. [#98](../issues/98) |
 | Umbau der Vorschlagslogik | [#99](../issues/99) | heute kein Ergebnis, funktionierender Zwischenstand Dienstag? |
 | Implementierung des UI Entwurfs | | [Ergebnis](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/grundlayout.gif) des UI Prototyps wird besprochen, [Farbpattern](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/colorpattern.png) finden alle gut, Anmerkungen zur SmartView in [#125](../issues/125) Robert passt den Kalender entsprechend der festgelegten Farben in den CSS Files an. |
+| FR | [#115](../issues/115) [#117](../issues/117) | Featurerequests für Spracheinstellung (E/DE) wird angenommen, FR für zusätzliche Statistiken angenommen aber als lowest prio eingestuft |
 | neue Tasks bis Dienstag | [#134](../issues/134) [#140](../issues/140) | alle arbeiten an den o.g. weiter, plus Refactoring der MainView Klasse und Anpassung der Klassenstruktur, so dass dann alle Funktionen einfach eingebaut werden können. |
 | Nächster Termin | | Dienstag 12.30 |
