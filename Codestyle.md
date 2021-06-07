@@ -33,10 +33,10 @@ Riesen Thema, einfacher gesagt als gemacht. Als kleiner Ausriss hier folgende Hi
 Machen das Leben erstmal vermeintlich leichter, sollten aber nur in absoluten Ausnahmen verwendet werden, da sie den Grundsätzen der OOp nicht folgen. I.d.R. sind sie gefährlich, weil übers gesamte Projekt hinweg der Wert geändert werden kann und die Objekte der Klasse alle den gleichen Wert haben. Das kann intendiert sein, sollte aber wenn es geht vermieden werden. Globale Variablen, z.B. zur Konfiguration sollten lieber als configfile (json, xml, whatever you like) gespeichert werden und daraus abgerufen werden.
 
 ### Fremde Libraries
-Machen das Leben ebenfalls erstmal vermeintlich leichter, sollte man aber vor allem im Rahmen eines solchen Projekts die Finger von lassen, es sei denn man braucht sie wirklich (z.B. für die UI, Graphen usw.). Je mehr out of the box kommt desto wartbarer, sicherer und nachvollziehbarer.
+Machen das Leben ebenfalls erstmal vermeintlich leichter, sollte man aber vor allem im Rahmen eines solchen Projekts nicht mit übertreiben, es sei denn man braucht sie wirklich (oft z.B. für die UI, Graphen, Unittesting usw.). Je mehr out of the box kommt desto wartbarer, (manchmal sicherer) und nachvollziehbarer.
 
 ### Github und Stackoverflow
-Nur im Notfall, das meiste was man auf SOF findet ist veraltet oder Müll. Im Zweifel sollte man auf jeden Fall nie Code verwenden, von dem ihr selbst nicht versteht, was er tut... Zudem erfüllt es selten genau den Zweck den man braucht sondern macht zu wenig oder zu viel. Also als Verständnisgrundlage gut, aber nicht um eigenen Code zu schreiben. Ist bisschen wie Wiki: Gute Quelle für nen Überblick, aber abschreiben sollte man eher nicht.
+Nur im Notfall, vieles was man auf SOF findet ist veraltet oder Müll. Im Zweifel sollte man auf jeden Fall nie Code verwenden, von dem ihr selbst nicht versteht, was er tut... Zudem erfüllt es selten genau den Zweck den man braucht sondern macht zu wenig oder zu viel (Boilerplate Code). Also als Verständnisgrundlage gut, aber nicht um eigenen Code zu schreiben. Ist bisschen wie Wiki: Gute Quelle für nen Überblick, aber abschreiben sollte man eher nicht.
 
 ### Debugging
 Nutzt den Debugger so oft es geht. Also Breakpoint(s) und step by step durch. Kenne by Eclipse die Shortcuts nicht, in VS Code ist es F10 um einen Schritt weiter zu gehen, F5 um zum nächsten Breakpoint zu springen und F11 um in ne Methode reinzuspringen wenn wir da grad halt machen. Konsolenausgaben zum Debuggen braucht man nur in Ausnahmen.
