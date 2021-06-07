@@ -61,7 +61,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
 | Kurzes Update der Fortschritte |  | alles klar soweit |
-| Erstellung Architekturmodell | | erledigt: [#17](../issues/17) und [#50](../issues/50) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: 1. [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) 2. [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/archmodel.png) |
+| Erstellung Architekturmodell | | erledigt: [#17](../issues/17) und [#50](../issues/50) kurze Einordnung MVC und Commitment auf Modell, gemeinsame Erstellung am Whiteboard. Ergebnisse: 1. [Whiteboard](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/MicrosoftTeams-image.png) 2. [grafisch](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/Architektur%20Planner%20High%20Level%20(4).png) |
 
 
 ### 4. Juni
