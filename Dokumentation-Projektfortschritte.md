@@ -12,7 +12,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
 | Erstellen von Userstories | [#21](../issues/21) | Jeder hat drei Userstories erstellt. [#22](../issues/22) [#23](../issues/23) [#24](../issues/24) [#25](../issues/25) [#26](../issues/26) [#27](../issues/27) [#28](../issues/28) [#29](../issues/29) [#30](../issues/30) [#31](../issues/31) [#32](../issues/32) [#33](../issues/33) [#34](../issues/34) [#35](../issues/35) [36](../issues/36) [#37](../issues/37) [#38](../issues/38) [#39](../issues/39) [#115](../issues/115) [#116](../issues/116) [#117](../issues/117) |
-| Spezifizierung der Idee | | Wir wollen die App für Desktop (nicht mobile) umsetzen. Wir wollen in einem POC probieren, ob wie APIs einbinden können um Wegstrecken und Öffnungszeiten mit einzubeziehen. |
+| Spezifizierung der Idee | | Wir wollen die App für Desktop (nicht mobile) umsetzen. Wir wollen in einem POC probieren, ob wie APIs einbinden können um Wegstrecken und Öffnungszeiten mit einzubeziehen. Kurzpräsentation soll erstellt werden für OOP-Kurs. |
 | Einigung Projektmanagementsystem | | Wir wollen GitHub als PM System und für die Sourcecodeverwaltung nutzen. |
 | grobe Definition der Meilensteine | | Wir wollen das Projekt möglichst nicht in die Praxisphase strecken, da einige von uns dann sehr wenig Zeit haben werden. |
 
@@ -26,6 +26,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | UI Mock | [#73](../issues/73) | Eine grober Entwurf für die Nutzeroberfläche soll erstellt werden (Adobe XD, Stift und Papier) |
 | Aufgabenverteilung für die Woche |  | s. Tickets |
 | Entscheidung UI Framework | | Wir entscheiden uns für JavaFX um zusätzlichen Aufwand durch JS Frameworks zu vermeiden, den wir im Rahmen dieses Projektes nicht für angemessen halten. |
+| Präsentation | | Wir haben eine [Kurzübersicht](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/Kalenderapp.png) erstellt, die von Corentin im Kurs vorgestellt wird. |
 
 ### 21. Mai
 | Thema | Tickets | Ergebnis |
@@ -72,7 +73,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Scraper und Parser | [#102](../issues/102) | Sehr herausfordernd aufgrund der chaotischen HTML des HWR Kalenders, sollte aber mit eigenem Parser gehen (keine lib), funktionsfähiges Zwischenergebnis ist für Dienstag angestrebt. |
 | Umbau der Factory | | Ist umgebaut und kann jetzt fürs Testen der Smarten Suche genutzt werden. [#98](../issues/98) |
 | Umbau der Vorschlagslogik | [#99](../issues/99) | heute kein Ergebnis, funktionierender Zwischenstand Dienstag? |
-| Implementierung des UI Entwurfs | | [Ergebnis](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/grundlayout.gif) des UI Prototyps wird besprochen, [Farbpattern](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/colorpattern.png) finden alle gut, Anmerkungen zur SmartView in [#125](../issues/125) Robert passt den Kalender entsprechend der festgelegten Farben in den CSS Files an. |
+| Implementierung des UI Entwurfs | | [Ergebnis](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/grundlayout.gif) des UI Prototyps wird besprochen, [Farbpattern](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/colorpattern.png) finden alle gut, Anmerkungen zur SmartView in [#125](../issues/125) Robert passt den Kalender entsprechend der festgelegten Farben in den CSS Files an. Als UI Framework wollen wir gerne JMetro benutzen, welches sich stilistisch an Win10 orientiert und alle notwendigen Elemente unterstützt und durch CSS Files einfach an unsere Farbpalette anpassbar ist. |
 | FR | [#115](../issues/115) [#117](../issues/117) | Featurerequests für Spracheinstellung (E/DE) wird angenommen, FR für zusätzliche Statistiken angenommen aber als lowest prio eingestuft |
 | neue Tasks bis Dienstag | [#134](../issues/134) [#140](../issues/140) | alle arbeiten an den o.g. weiter, plus Refactoring der MainView Klasse und Anpassung der Klassenstruktur, so dass dann alle Funktionen einfach eingebaut werden können. |
 | Nächster Termin | | Dienstag 12.30 |
