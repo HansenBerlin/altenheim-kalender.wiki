@@ -77,3 +77,16 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | FR | [#115](../issues/115) [#117](../issues/117) | Featurerequests für Spracheinstellung (E/DE) wird angenommen, FR für zusätzliche Statistiken angenommen aber als lowest prio eingestuft |
 | neue Tasks bis Dienstag | [#134](../issues/134) [#140](../issues/140) | alle arbeiten an den o.g. weiter, plus Refactoring der MainView Klasse und Anpassung der Klassenstruktur, so dass dann alle Funktionen einfach eingebaut werden können. |
 | Nächster Termin | | Dienstag 12.30 |
+
+
+### 8. Juni
+| Thema | Tickets | Ergebnis |
+| --- | --- | --- |
+| POCs Import und Export | [#103](../issues/103) [#104](../issues/104) | Biweekly Lib erschwert die Umwandlung, wel deprecated Java Klassen verwendet werden. Nochmal Research nach anderen, aktualleren libs. |
+| Scraper und Parser | [#102](../issues/102) | Durch Row und Columnspan Definitionen in der HTMl extrem fehleranfällig. Plan B: Download der ICS von der Webseite und Import über o.g. Funktionalität. Es bleibt also das regelmäßige Scraping der Website, Idee durch Nutzereingabe auch andere Fachbereiche/Kurse zu definieren - Scraper müsste entsprechend auf Robusheit getestet werden. |
+| Implementierung des UI Entwurfs | | CSS Files für beide Modi fertig, noch kleine Anpassungen, kann aber als abgeschlossen angesehen werden. |
+| Anpassung der Klassenstruktur und Refactoring | | erledigt: [#134](../issues/134) [#140](../issues/140) ermöglichen eine einfache modulare Integration der anderen Controller |
+| Vorschlagslogik | [#99](../issues/99) [#152](../issues/152) | Grundmethode zur Suche freier Slots läuft, Testcases sollen mit Unittests abgedeckt werden, jetzt Erstellung weiterer Methoden für die Suche (Datenaufbereitung und konkrete Vorschläge) |
+| Research Persistenz | [#158](../issues/158) | Zum Speichern der (evtl. recht großen) Kalendereintragssammlungen sollten wir mal die Serialisierung von Java auf Performance checken und je nach Ergebniss ggfs. über Objekt vs. relationale DB nachdenken. |
+| Aufgaben | | Weiterarbeit an Tickets für Import, Export, Scraping, UI, Vorschlagslogik bis Freitag |
+| nächster Termin | | Freitag, 11.6 |
