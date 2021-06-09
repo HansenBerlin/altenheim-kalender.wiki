@@ -1,7 +1,7 @@
 Hier können wir alles hochladen was an externen Dokumenten entsteht. Ordner im Master wikiUploads, dort die Files hochladen und hier verlinken.
 
 ## Dokumentation
-* Lastenheft
+* [Lastenheft](https://github.com/HansenBerlin/altenheim-kalender/files/6619467/Lastenheft.docx)
 * [Grobes Usecasediagramm (ohne Abhängigkeiten)](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/usecases.png)
 * [Aktivitätsdiagramm für Smarte Suchlogik](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/activity%20diagram.png)
 
