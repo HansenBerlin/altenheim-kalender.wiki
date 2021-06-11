@@ -82,7 +82,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 ### 8. Juni
 | Thema | Tickets | Ergebnis |
 | --- | --- | --- |
-| POCs Import und Export | [#103](../issues/103) [#104](../issues/104) | Biweekly Lib erschwert die Umwandlung, wel deprecated Java Klassen verwendet werden. Nochmal Research nach anderen, aktualleren libs. |
+| POCs Import und Export | [#103](../issues/103) [#104](../issues/104) | Biweekly Lib erschwert die Umwandlung, wel deprecated Java Klassen verwendet werden. Nochmal Research nach anderen, aktuelleren libs. |
 | Scraper und Parser | [#102](../issues/102) | Durch Row und Columnspan Definitionen in der HTMl extrem fehleranfällig. Plan B: Download der ICS von der Webseite und Import über o.g. Funktionalität. Es bleibt also das regelmäßige Scraping der Website, Idee durch Nutzereingabe auch andere Fachbereiche/Kurse zu definieren - Scraper müsste entsprechend auf Robusheit getestet werden. |
 | Implementierung des UI Entwurfs | | CSS Files für beide Modi fertig, noch kleine Anpassungen, kann aber als abgeschlossen angesehen werden. |
 | Anpassung der Klassenstruktur und Refactoring | | erledigt: [#134](../issues/134) [#140](../issues/140) ermöglichen eine einfache modulare Integration der anderen Controller |
@@ -90,3 +90,19 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Research Persistenz | [#158](../issues/158) | Zum Speichern der (evtl. recht großen) Kalendereintragssammlungen sollten wir mal die Serialisierung von Java auf Performance checken und je nach Ergebniss ggfs. über Objekt vs. relationale DB nachdenken. |
 | Aufgaben | | Weiterarbeit an Tickets für Import, Export, Scraping, UI, Vorschlagslogik bis Freitag |
 | nächster Termin | | Freitag, 11.6 |
+
+
+### 11. Juni
+| Thema | Tickets | Ergebnis |
+| --- | --- | --- |
+| POCs Import und Export | [#103](../issues/103) [#104](../issues/104) | Neue lib (ical4) ausprobiert, funktioniert gut auch für unsere Kalenderobjekte. POCs done, jetzt Implementierung |
+| Scraper und Parser | [#102](../issues/102) | Kann die nun zuverlässige Import Funktion nutzen, also muss nur noch der Scraper gebaut werden, Estimation: funktional bis zur Retro |
+| Vorschlagslogik | [#99](../issues/99) [#152](../issues/152) | Tests für alle Cases bestätigen die Funktionalität der nochmal refactorten Methode. Nächster Schritt eine Methode zur Datenaufbereitung des Userinputs und eine nachgelagerte Methode um konkrete Vorschläg in den ermittelten Slots zu machen. |
+| Persistenz |  | [#158](../issues/158) done. Java Serialisierung für unsere Usecases ausreichend in der Performance (ca. 2 sec für ser/deser. für 10k komplexere Kontakteinträge), funktioniert aber aufgrund privater Properties der verwendeten Klassen des Kalenderframeworks für die Einträge nicht zuverlässig. Datenbanken nach Besprechung als Overkill eingeordnet. Nutzung der Parsingfunktionen des Frameworks für Import Export kann für Persisietierung verwendet werden, Benchmark ca. 500ms für 500k Einträge load/save. Settings etc. werden analog der Kontakte serialisiert (noch keine Implementierung) |
+| Architektur |  | [#158](../issues/158) done. Bau der Objekte nach DI Konzept in einer Objectfactory, ist implementiert, PR heute abend an alle mit Kommentaren für ein besseres Verständnis |
+| Sprint Planning | [LABEL CURRENT SPRINT](../../issues?q=label%3A"CURRENT+SPRINT") | Kurzes Commitment der Planung: Sprintziel setzen, Input aus Backlog und teilweise Tickets die schon bearbeitet werden, Refinement der Inputtickets, Zuordnung der Personen; Erstellung eines Labels zum Taggen der Tickets für den Sprint |
+| Ziel |  | Einbau in die vorhandene Architektur der bereits erstellten bzw. während des Sprints fertig gestellten Kernfunktionalitäten "Smarte Suche", "Import", "Export", "HWR Kalender Scraping", "Persistierung der Kalendereinträge (Speichern und Laden beim Starten). Zur Retro wollen wir eine lauffähige Version, die über die bereits erstellte UI diese Funktionalitäten bereitstellt und aufruft, sowie einen validen Output liefert. |
+| Vorbereitung Vortrag OOP Kurs |  | Themen: Analyse (Usecasediagramm), Konzept (Klassendiagramm eines Usecases), Überbau (Architektur, Design Pattern). Je 2er Teams, die 10 Minuten vorbereiten mit Grundlage des SmartSearch Usecases: Analyse: Kamilla, Robert; Konzept: Nico S. und Corentin; Überbau: Danny und Hannes, Nico R. ordnet sich noch zu |
+| nächster Termin |  | Dienstag 9 Uhr mit Anna Saucken, anschließend Zwischenstand/Biweekly |
+
+
