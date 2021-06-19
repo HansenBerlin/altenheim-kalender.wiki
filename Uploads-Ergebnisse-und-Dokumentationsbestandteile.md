@@ -14,6 +14,9 @@ Hier können wir alles hochladen was an externen Dokumenten entsteht. Ordner im 
 * [individuelles Color Pattern](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/colorpattern.png)
 * [Layout Prototyp](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/grundlayout.gif)
 * [Klassendiagramm Usecase Smartsearch (Entwurf)](https://raw.githubusercontent.com/HansenBerlin/altenheim-kalender/master/wikiUploads/images/kalender12.png)
+* [Präsentation Semesterende](https://github.com/HansenBerlin/altenheim-kalender/blob/master/wikiUploads/documents/smart%20planner.pdf)
+* [UML Architektur (gehört noch zur Präsi)](https://github.com/HansenBerlin/altenheim-kalender/blob/master/wikiUploads/images/umlkomplett.png)
+
 
 ## Knowledge
 * [Git Projektmanagement (.pdf)](https://github.com/HansenBerlin/altenheim-kalender/blob/master/wikiUploads/documents/Git.pdf)
