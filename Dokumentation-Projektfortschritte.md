@@ -11,6 +11,7 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 * [4. Juni](#4-juni) 
 * [8. Juni](#8-juni) 
 * [11. Juni](#11-juni) 
+* [18. Juni](#18-juni) 
 
 ### 30. April:
 | Thema | Tickets | Ergebnis |
@@ -115,5 +116,10 @@ Hier können wir kurz die Fortschritte der Weeklys / Biweeklys mit Verlinkung de
 | Ziel |  | Einbau in die vorhandene Architektur der bereits erstellten bzw. während des Sprints fertig gestellten Kernfunktionalitäten "Smarte Suche", "Import", "Export", "HWR Kalender Scraping", "Persistierung der Kalendereinträge (Speichern und Laden beim Starten). Zur Retro wollen wir eine lauffähige Version, die über die bereits erstellte UI diese Funktionalitäten bereitstellt und aufruft, sowie einen validen Output liefert. |
 | Vorbereitung Vortrag OOP Kurs |  | Themen: Analyse (Usecasediagramm), Konzept (Klassendiagramm eines Usecases), Überbau (Architektur, Design Pattern). Je 2er Teams, die 10 Minuten vorbereiten mit Grundlage des SmartSearch Usecases: Analyse: Kamilla, Robert; Konzept: Nico S. und Corentin; Überbau: Danny und Hannes, Nico R. ordnet sich noch zu |
 | nächster Termin |  | Dienstag 9 Uhr mit Anna Saucken, anschließend Zwischenstand/Biweekly |
+
+### 18. Juni
+| Thema | Tickets | Ergebnis |
+| Sprintziel |  | größtenteils erreicht, die Hauptfunktionen können über Dummybuttons angesteuert werdnen und funktionieren. Die Einbeziehung der Wege und Öffnungszeiten in der smarten Suche klappt noch nicht und wurde für die Präsentation hardgecoded. |
+| Aufgaben für die nächste Woche |  | Aufgrund der Klausur wollen wir etwas kürzer treten. Alle überprüfen die Userstories an denen sie im Sprint gearbeitet haben, aktualisieren die Tasks und erledigen ggfs. noch fehlende Subtasks dieser Stories die es nicht in das Sprintziel geschafft haben. Wir sollen aber keine neuen Tickets zuweisen, aber auf jeden Fall Tickets erstellen wenn noch Tasks auftauchen oder Fehler entdeckt werden. |
 
 
